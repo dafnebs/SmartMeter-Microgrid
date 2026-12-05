@@ -73,7 +73,7 @@ Nos modos 1 e 2 o medidor não conecta no Wi-Fi nem no Blynk.
 
 ## Aplicativo
 
-Configuração do Blynk (datastreams, widgets e regras): [BLYNK.md](BLYNK.md)
+Configuração do Blynk (datastreams, widgets e regras): [BLYNK.md](Arquivos Blynk IoT/BLYNK.md)
 
 ## Vídeo
 
