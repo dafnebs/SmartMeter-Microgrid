@@ -53,3 +53,18 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ===== Projeto SM-TCC (STM32CubeIDE) =====
+
+# Senhas e token: NUNCA sobem (use credenciais_exemplo.h como modelo)
+credenciais.h
+
+# Pastas e arquivos gerados pela compilação
+Debug/
+Release/
+*.cyclo
+*.list
+
+# Configurações locais do CubeIDE
+*.launch
+.settings/
