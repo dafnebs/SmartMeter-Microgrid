@@ -75,6 +75,9 @@ Nos modos 1 e 2 o medidor não conecta no Wi-Fi nem no Blynk.
 
 Configuração do Blynk (datastreams, widgets e regras): [BLYNK.md](Arquivos_Software/BLYNK.md)
 
+## Ensaios
+Teste dos MOSFETs e ramo do veículo (pendente): [TESTES.md](Arquivos_Software/TESTES.md)
+
 ## Vídeo
 
 Demonstração das funcionalidades: (link do vídeo)
