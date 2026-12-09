@@ -80,4 +80,4 @@ Teste dos MOSFETs e ramo do veículo (pendente): [TESTES.md](Arquivos_Software/T
 
 ## Vídeo
 
-Demonstração das funcionalidades: [(link do vídeo)](https://youtu.be/bFn6WSGy0EQ)
+Demonstração das funcionalidades: [Link](https://youtu.be/bFn6WSGy0EQ)
