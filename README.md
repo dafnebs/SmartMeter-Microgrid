@@ -5,6 +5,14 @@ Protótipo de medidor inteligente (smart meter) de baixo custo, com crédito pr�
 Trabalho de Conclusão de Curso – Engenharia Elétrica – UTFPR
 Autora: Dafne Bruno
 
+## Documentação
+
+O texto completo do Trabalho de Conclusão de Curso está disponível em [TCC-vf.pdf](TCC-vf.pdf).
+
+## Vídeo
+
+Demonstração das funcionalidades: [Link](https://youtu.be/bFn6WSGy0EQ)
+
 ## Funcionalidades
 
 - Medição de tensão, corrente e potência por circuito (INA219 e INA226 em três barramentos I2C)
@@ -77,7 +85,3 @@ Configuração do Blynk (datastreams, widgets e regras): [BLYNK.md](Arquivos_Sof
 
 ## Ensaios
 Teste dos MOSFETs e ramo do veículo (pendente): [TESTES.md](Arquivos_Software/TESTES.md)
-
-## Vídeo
-
-Demonstração das funcionalidades: [Link](https://youtu.be/bFn6WSGy0EQ)
