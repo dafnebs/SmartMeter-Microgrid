@@ -7,7 +7,7 @@ Autora: Dafne Bruno
 
 ## Documentação
 
-O texto completo do Trabalho de Conclusão de Curso está disponível em [TCC-vf.pdf](TCC-vf.pdf).
+O texto completo do Trabalho de Conclusão de Curso está disponível em [2025_1_20_final.pdf](Docs_TCC/2025_1_20_final.pdf).
 
 ## Vídeo
 
