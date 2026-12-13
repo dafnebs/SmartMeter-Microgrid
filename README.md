@@ -1,6 +1,6 @@
 # Medidor inteligente pré-pago para microrrede CC autoconsumidora
 
-Protótipo de medidor inteligente (smart meter) de baixo custo, com crédito pré-pago, para uma microrrede de corrente contínua com geração solar e eólica, bateria residencial e veículo elétrico (G2V/V2H).
+Protótipo de medidor inteligente (smart meter) de baixo custo, com crédito pré-pago, para uma microrrede de corrente contínua com geração solar e eólica, bateria residencial e veículo elétrico (G2V/V2G).
 
 Trabalho de Conclusão de Curso – Engenharia Elétrica – UTFPR
 Autora: Dafne Bruno
@@ -8,6 +8,8 @@ Autora: Dafne Bruno
 ## Documentação
 
 O texto completo do Trabalho de Conclusão de Curso está disponível em [Texto Base TCC](Docs_TCC/2025_1_20_final.pdf).
+
+![Protótipo do medidor inteligente](Docs_TCC/foto_capa.jpg)
 
 ## Vídeo
 
